@@ -1,10 +1,10 @@
 import streamlit as st
-from src.data_prep import clean_and_aggregate, load_or_generate_data
-from src.eda import plot_score_distribution, plot_venue_averages, summarize_innings
-from src.features_viz import build_player_features, compute_pca_3d, melt_top_batters
-from src.inspector import render_backend_inspector
-from src.models import cluster_batters, train_score_regressor, train_win_classifier
-from src.recommender import ETHICS_NOTES, recommend_similar_batters
+from data_prep import clean_and_aggregate, load_or_generate_data
+from eda import plot_score_distribution, plot_venue_averages, summarize_innings
+from features_viz import build_player_features, compute_pca_3d, melt_top_batters
+from inspector import render_backend_inspector
+from models import cluster_batters, train_score_regressor, train_win_classifier
+from recommender import ETHICS_NOTES, recommend_similar_batters
 
 st.set_page_config(page_title="IPL Insights", layout="wide")
 
